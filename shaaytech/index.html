@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مدونة تقنية</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="logo">
+      <img src="shaaytech.png" alt="Logo" />
+    </div>
+
+    <nav class="navbar">
+     <ul class="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="news.html" class="nav-link">News</a></li> <!-- سيتم فتحه في صفحة منفصلة -->
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#contact" class="nav-link">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <div class="menu-icon" onclick="toggleSidebar()">☰</div>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <ul>
+      <li><a href="#"><i class="fas fa-robot"></i> AI</a></li>
+      <li><a href="#"><i class="fas fa-mobile-alt"></i> Phone</a></li>
+      <li><a href="#"><i class="fas fa-building"></i> Company</a></li>
+      <li><a href="#"><i class="fas fa-globe"></i> Internet</a></li>
+      <li><a href="#"><i class="fas fa-gamepad"></i> Gaming</a></li>
+    </ul>
+  </aside>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>مرحبًا بك في ShaayTech</h1>
+      <p>مدونة تقنية عصرية تقدم لك أحدث الأخبار، التحليلات، والمراجعات في عالم الذكاء الاصطناعي، الهواتف، الإنترنت، والألعاب.</p>
+      <a href="#news" class="hero-button">ابدأ التصفح</a>
+    </div>
+  </section>
+
+  <section class="News" id="news">
+    <h1 class="section-title">آخر <span class="gradient-text">الأخبار</span></h1>
+    <div class="row">
+      <div class="card">
+        <div class="image-box">
+          <img src="photo/company.jpg" alt="">
+        </div>
+        <div class="content">
+          <h2>Company</h2>
+          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptates quasi id, soluta fuga laboriosam, est, facere eum expedita accusamus obcaecati quibusdam.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="image-box">
+          <img src="photo/AI.jpeg" alt="">
+        </div>
+        <div class="content">
+          <h2>AI</h2>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. In quam voluptas nisi assumenda distinctio eligendi facilis architecto? Dolorum, quibusdam ad?</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="image-box">
+          <img src="photo/gaming.jpg" alt="">
+        </div>
+        <div class="content">
+          <h2>Gaming</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla laudantium fugiat ea laborum eligendi quos molestiae provident sunt pariatur beatae tempora eius.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row center">
+      <div class="card">
+        <div class="image-box">
+          <img src="photo/phone.avif" alt="">
+        </div>
+        <div class="content">
+          <h2>Phones</h2>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deleniti, tempore dolore tenetur molestiae dignissimos illum, nobis fugit eos, debitis unde sit!</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="image-box">
+          <img  src="photo/internet.png" alt="">
+        </div>
+        <div class="content">
+          <h2>Internet</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor impedit sed assumenda facere distinctio adipisci consequatur fugiat explicabo, accusantium atque sint esse!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+    <!-- قسم من نحن -->
+  <section class="about" id="about">
+    <div class="about-container reveal">
+      <div class="about-content">
+        <h1 class="section-title">من <span class="gradient-text">نحن</span></h1>
+        <p>نحن فريق ShaayTech، مجموعة من المتحمسين للتكنولوجيا نهدف إلى تقديم أحدث الأخبار والمقالات التقنية بطريقة سهلة وممتعة. نغطي مواضيع متعددة مثل الذكاء الاصطناعي، الهواتف الذكية، الشركات التقنية، الإنترنت والألعاب.</p>
+        <p>تأسست مدونتنا في عام 2020 بهدف نشر المعرفة التقنية وتقديم محتوى عالي الجودة للقراء الناطقين باللغة العربية.</p>
+        <div class="stats">
+          <div class="stat">
+            <h3>500+</h3>
+            <p>مقالة</p>
+          </div>
+          <div class="stat">
+            <h3>50K+</h3>
+            <p>قارئ شهري</p>
+          </div>
+          <div class="stat">
+            <h3>20+</h3>
+            <p>كاتب</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="فريق العمل">
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+   <!-- قسم الاتصال -->
+  <section class="contact" id="contact">
+    <h1 class="section-title">اتصل <span class="gradient-text">بنا</span></h1>
+    <div class="contact-container reveal">
+      <div class="contact-info">
+        <h3>معلومات التواصل</h3>
+        <p>نحن هنا لمساعدتك والإجابة على استفساراتك. لا تتردد في التواصل معنا.</p>
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <p>Yabroud, Syria</p>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <p>+1234567890</p>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <p>info@shaaytech.com</p>
+        </div>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>أرسل لنا رسالة</h3>
+        <form>
+          <input type="text" placeholder="اسمك" required>
+          <input type="email" placeholder="بريدك الإلكتروني" required>
+          <input type="text" placeholder="الموضوع" required>
+          <textarea placeholder="رسالتك" rows="5" required></textarea>
+          <button type="submit">إرسال</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+
+    <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>ShaayTech</h3>
+        <p>مدونة تقنية تقدم أحدث الأخبار والمقالات في عالم التكنولوجيا.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h3>الأقسام</h3>
+        <ul>
+          <li><a href="#">الذكاء الاصطناعي</a></li>
+          <li><a href="#">الهواتف</a></li>
+          <li><a href="#">الشركات</a></li>
+          <li><a href="#">الإنترنت</a></li>
+          <li><a href="#">الألعاب</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>روابط سريعة</h3>
+        <ul>
+          <li><a href="#">الصفحة الرئيسية</a></li>
+          <li><a href="#">الأخبار</a></li>
+          <li><a href="#">من نحن</a></li>
+          <li><a href="#">اتصل بنا</a></li>
+          <li><a href="#">سياسة الخصوصية</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h3>اتصل بنا</h3>
+        <ul>
+          <li><i class="fas fa-envelope"></i> info@shaaytech.com</li>
+          <li><i class="fas fa-phone"></i> +1234567890</li>
+          <li><i class="fas fa-map-marker-alt"></i> Yabroud</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="copyright">
+      <p>&copy; 2025 ShaayTech. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- زر العودة للأعلى -->
+  <div class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
